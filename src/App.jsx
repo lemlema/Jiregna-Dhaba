@@ -124,7 +124,7 @@ function App() {
   </a>
 
 
-  <a href="weixin://dl/chat?wxid=wxid_4m7on8lrx2ax22" aria-label="WeChat">
+  <a href="weixin://dl/chat?wxid=4m7on8lrx2ax22" aria-label="WeChat">
   <FontAwesomeIcon icon={faWeixin} />
 </a>
 
