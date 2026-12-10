@@ -115,19 +115,20 @@ function App() {
         </div>
         <div className="socials">
           <div className="socials">
-  <a href={`https://wa.me/${person.whatsapp}`} aria-label="WhatsApp">
+  <a href={`https://wa.me/${+251917361706}`} aria-label="WhatsApp">
     <FontAwesomeIcon icon={faWhatsapp} />
   </a>
 
-  <a href={person.linkedin} aria-label="LinkedIn">
+   <a href="https://www.linkedin.com/in/jiregna-dhaba-gutama/" aria-label="LinkedIn">
     <FontAwesomeIcon icon={faLinkedin} />
   </a>
 
-  <a href="wxid_4m7on8lrx2ax22" aria-label="WeChat">
-    <FontAwesomeIcon icon={faWeixin} />
-  </a>
 
-  <a href="@Jiregna_dhaba" aria-label="Telegram">
+  <a href="weixin://dl/chat?wxid=wxid_4m7on8lrx2ax22" aria-label="WeChat">
+  <FontAwesomeIcon icon={faWeixin} />
+</a>
+
+  <a href="https://t.me/@Jiregna_dhaba" aria-label="Telegram">
     <FontAwesomeIcon icon={faTelegram} />
   </a>
 </div>
