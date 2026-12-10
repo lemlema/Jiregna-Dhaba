@@ -21,12 +21,12 @@ const employees = {
   jiregna: {
     name: "Jiregna Dhaba",
     title: "Head,Strategic Accounts",
-    phone: "+251917361706/+251911827906",
+    phone: "+251917361706",
     email: "Jiregna.dhaba@coopbankoromiasc.com",
     website: "coopbankoromia.com.et",
     company: "Cooperative Bank of Oromia",
     photo: "/photo/Jiregna.jpg",
-    whatsapp: "251900000000",
+    whatsapp: "+251917361706",
     linkedin: "https://linkedin.com"
   },
   
@@ -123,11 +123,11 @@ function App() {
     <FontAwesomeIcon icon={faLinkedin} />
   </a>
 
-  <a href="https://wechat.com/" aria-label="WeChat">
+  <a href="wxid_4m7on8lrx2ax22" aria-label="WeChat">
     <FontAwesomeIcon icon={faWeixin} />
   </a>
 
-  <a href="https://t.me/" aria-label="Telegram">
+  <a href="@Jiregna_dhaba" aria-label="Telegram">
     <FontAwesomeIcon icon={faTelegram} />
   </a>
 </div>
