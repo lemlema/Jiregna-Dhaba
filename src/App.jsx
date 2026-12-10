@@ -128,7 +128,7 @@ function App() {
   <FontAwesomeIcon icon={faWeixin} />
 </a>
   
-  <a href="https://t.me/Almighty02" aria-label="Telegram">
+  <a href="https://t.me/@Jiregna_dhaba" aria-label="Telegram">
     <FontAwesomeIcon icon={faTelegram} />
   </a>
 </div>
